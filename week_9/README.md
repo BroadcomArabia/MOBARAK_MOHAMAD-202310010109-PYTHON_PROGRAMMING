@@ -17,4 +17,4 @@ python3 main.py
 
 ## Demo Video Of The Application
 
-<video controls src="Video_Week_9.mp4" title="Title"></video>
+![alt text](Video_Week_9.gif)
